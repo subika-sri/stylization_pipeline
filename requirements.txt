@@ -1,0 +1,7 @@
+# video_downloader.py, stylize.py, postprocess_v2.py
+requests
+opencv-python
+openai
+pandas
+fal-client
+openpyxl
